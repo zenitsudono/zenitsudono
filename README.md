@@ -1,6 +1,4 @@
-<p align="right">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=zenitsudono.zenitsudono" alt="Profile Visitors" />
-</p>
+
 
 <p align="center">
   <img src="assets/profile_banner.png" alt="Zenitsudono — Android &amp; Kotlin Developer Banner" width="100%" />
